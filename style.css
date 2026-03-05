@@ -1,0 +1,129 @@
+/* ===== Base ===== */
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  margin: 0;
+  background-color: #ffffff;
+  color: #111111;
+}
+
+/* ===== Skip link (accessibility) ===== */
+.skip-link{
+  position: absolute;
+  left: -9999px;
+  top: 10px;
+  background: #ffffff;
+  color: #111111;
+  padding: 8px 12px;
+  border: 2px solid #111111;
+  border-radius: 6px;
+  z-index: 9999;
+}
+.skip-link:focus{
+  left: 10px;
+}
+
+/* ===== Header ===== */
+header{
+  background-color: #1f2937;
+  padding: 16px;
+}
+h1{
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #ffffff;
+  margin: 0;
+}
+
+/* ===== Nav (inline-block + width ~80%) ===== */
+nav{
+  background-color: #111827;
+  padding: 10px 16px;
+  display: inline-block;
+  width: 80%;
+  vertical-align: top;
+}
+
+nav a{
+  color: #ffffff;
+  text-decoration: none;
+  margin-right: 12px;
+}
+nav a:hover,
+nav a:focus{
+  text-decoration: underline;
+}
+
+/* Descendant selector: only images inside nav (width ~10%) */
+nav img{
+  width: 10%;
+  height: auto;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+/* ===== Main ===== */
+main{
+  background-color: #f3f4f6;
+  font-size: 18px;
+  padding: 16px;
+}
+
+/* ===== Footer ===== */
+footer{
+  background-color: #1f2937;
+  color: #ffffff;
+  padding: 12px 16px;
+}
+p{
+  line-height: 1.6;
+}
+
+/* ===== li style must be commented out (HW requirement) ===== */
+/* li{
+  display: inline-block;
+  width: 30%;
+  margin: 6px 6px 6px 0;
+  vertical-align: top;
+} */
+
+/* ===== GRID: 2 columns ~40% each ===== */
+.grid{
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: space-between;
+  align-items: start;
+  row-gap: 16px;
+  column-gap: 16px;
+}
+
+/* Descendant selector: only images in .grid */
+.grid img{
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+
+/* ===== FLEX ===== */
+.flex{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.flex img{
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+
+/* Optional: make cards look tidy */
+.card{
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 12px;
+}
